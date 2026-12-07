@@ -1,4 +1,4 @@
 - 👋 Hi, I’m @Cunbuca
 - 👀 I’m interested in : learn more.
-- 🌱 I’m currently learning : Lua, PHP.
+- 🌱 I’m currently learning : Lua, PHP, Rust.
 - ⚡ Fun fact : i can solve the Rubik's cube.
